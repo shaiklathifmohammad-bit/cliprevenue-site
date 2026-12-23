@@ -1,0 +1,6 @@
+.DS_Store
+.env
+*.pem
+client_secret*.json
+*_oauth_client.json
+*.token

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ClipRevenue — Local clipping and official YouTube publishing</title>
+    <meta
+      name="description"
+      content="ClipRevenue is a local desktop app that prepares short-form clips and publishes them to a YouTube channel through the official YouTube Data API after the channel owner authorizes access."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">ClipRevenue</a>
+      <nav>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+        <a href="revoke.html">Revoke access</a>
+      </nav>
+    </header>
+    <main>
+      <h1>ClipRevenue</h1>
+      <p class="lead">
+        ClipRevenue is a local application that helps a channel owner turn authorized long-form footage into captioned short clips and publish those clips through official platform APIs.
+      </p>
+
+      <section class="card">
+        <h2>What the app does</h2>
+        <ul>
+          <li>Imports footage the owner is allowed to use.</li>
+          <li>Creates transcripts, candidate clips, and vertical renders on the owner’s computer.</li>
+          <li>Generates titles, descriptions, captions, and hashtags from the clip itself.</li>
+          <li>Connects a YouTube channel only after the owner completes Google’s official OAuth consent screen.</li>
+          <li>Uploads approved videos with the YouTube Data API and records the result locally.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Why ClipRevenue asks for Google access</h2>
+        <p>
+          YouTube publishing uses Google authorization. ClipRevenue requests only the YouTube permissions it currently uses:
+        </p>
+        <ul>
+          <li><strong>YouTube upload</strong> — to upload a video the owner chose to publish.</li>
+          <li><strong>YouTube read-only</strong> — to confirm the connected channel and check that an upload finished processing.</li>
+        </ul>
+        <p>
+          ClipRevenue does not ask for a Google password, does not use unofficial YouTube upload methods, and does not sell Google user data.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Where data is stored</h2>
+        <p>
+          The app runs locally. Channel identifiers, upload history, and OAuth tokens stay on the owner’s computer. This public website is informational only. It does not collect YouTube account data, and it does not host the ClipRevenue application or its private files.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Policies</h2>
+        <p>
+          Read the <a href="privacy.html">Privacy Policy</a> before authorizing Google access.
+          The <a href="terms.html">Terms of Service</a> include the required YouTube terms notice.
+          To disconnect Google access, follow the <a href="revoke.html">revocation instructions</a>.
+        </p>
+      </section>
+    </main>
+    <footer>
+      ClipRevenue uses YouTube API Services.
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ·
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a> ·
+      <a href="privacy.html">ClipRevenue Privacy Policy</a>
+    </footer>
+  </body>
+</html>
